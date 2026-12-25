@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "agy-bridge": {
+      "command": "node",
+      "args": [
+        "C:\\path\\to\\agent-bridge-kit\\agy-bridge\\src\\cli.mjs",
+        "mcp"
+      ],
+      "env": {
+        "AGY_BRIDGE_WORKSPACE_ROOT": "C:\\workspace",
+        "AGY_BRIDGE_HANDOFF_ROOT": "C:\\handoff\\Agy-Handoff"
+      }
+    }
+  }
+}

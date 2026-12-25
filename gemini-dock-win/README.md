@@ -117,11 +117,12 @@ python -X utf8 ".\src\geminidock.py" reset-session --session-id "work-carbon-01"
 - **客户端版本耦合**：底层依赖 Gemini 桌面端 UIA 控件树特征与 URL 路由规则，若官方桌面端发生较大改版，可能需要同步更新 `src/win_uia_helper.cs` 中的控件定位规则。
 - **隐私与记忆边界**：工具不会修改 Google 账号的全局记忆设置，也不删除云端历史；建议避免在提示词中传入密钥、Cookie 等敏感信息，并将模型返回值视为不可信外部文本处理。
 
-## 致谢与参考
+## 致谢与上游参考
 
 本项目在设计与实现过程中参考了以下社区开源项目的思路与经验：
-- [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)
-- [PAImouxing/geminidock-win](https://github.com/PAImouxing/geminidock-win)
-- [huangxiao1234/gemini-desktop-mcp](https://github.com/huangxiao1234/gemini-desktop-mcp)
-- [eugmars825/gemini-app-delegate-win](https://github.com/eugmars825/gemini-app-delegate-win)
-- [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link)
+- 原版上游（macOS）：[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)
+- Windows 参考实现：[PAImouxing/geminidock-win](https://github.com/PAImouxing/geminidock-win)
+- Windows 参考实现：[huangxiao1234/gemini-desktop-mcp](https://github.com/huangxiao1234/gemini-desktop-mcp)
+- Windows 参考实现：[eugmars825/gemini-app-delegate-win](https://github.com/eugmars825/gemini-app-delegate-win)
+- Windows 参考实现：[amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link)
+- 配合扩展本机能力的 MCP 上游：[ssesweb/local-mcp](https://github.com/ssesweb/local-mcp)

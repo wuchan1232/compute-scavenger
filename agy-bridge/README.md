@@ -17,6 +17,7 @@
 ```text
 agy-bridge/
 ├── package.json
+├── mcp_config.example.json        # Stdio MCP Server 配置模板
 ├── sidecar/
 │   └── sidecar.example.json       # Sidecar 注册配置模板
 ├── scripts/                       # Agent 生命周期 Hook 脚本
