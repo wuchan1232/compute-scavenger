@@ -1,0 +1,30 @@
+# Compiled binaries & build outputs (source-only repository)
+bin/
+*.exe
+*.dll
+*.pdb
+
+# Local reference clones & scratch files
+refs/
+*.tmp
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Local secrets & runtime configs
+doorbell.json
+workers.json
+.env
+.env.*
+
+# OS metadata
+.DS_Store
+Thumbs.db

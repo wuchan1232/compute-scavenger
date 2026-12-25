@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "geminidock-win": {
+      "command": "python",
+      "args": [
+        "C:\\path\\to\\gemini-dock-win\\src\\mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

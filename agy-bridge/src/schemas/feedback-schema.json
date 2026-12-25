@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "verdict",
+    "decision_owner",
+    "completed",
+    "verified",
+    "unverified",
+    "artifacts",
+    "next_steps"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["done", "blocked"]
+    },
+    "verdict": {
+      "type": "string",
+      "enum": ["deliverable", "needs_revision", "needs_review", "blocked"]
+    },
+    "decision_owner": {
+      "type": "string",
+      "enum": ["none", "runner", "user"]
+    },
+    "completed": {
+      "type": "string",
+      "description": "What was completed or the concrete review findings with file/line evidence."
+    },
+    "verified": {
+      "type": "string",
+      "description": "Exact commands run and observed verification results."
+    },
+    "unverified": {
+      "type": "string",
+      "description": "What was not verified, gaps, or remaining risks."
+    },
+    "artifacts": {
+      "type": "string",
+      "description": "Modified/inspected file paths or output artifacts."
+    },
+    "next_steps": {
+      "type": "string",
+      "description": "Who needs to decide what, or concrete revision items."
+    }
+  }
+}
