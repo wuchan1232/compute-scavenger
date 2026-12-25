@@ -3,7 +3,7 @@
     "agy-bridge": {
       "command": "node",
       "args": [
-        "C:\\path\\to\\agent-bridge-kit\\agy-bridge\\src\\cli.mjs",
+        "C:\\path\\to\\compute-scavenger\\agy-bridge\\src\\cli.mjs",
         "mcp"
       ],
       "env": {
